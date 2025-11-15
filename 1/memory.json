@@ -1,0 +1,30 @@
+{
+  "tasks": [
+    "Math: Integrals practice",
+    "Chemistry: Electrochemistry notes",
+    "CS: Implement linked list"
+  ],
+  "last_plan": [
+    {
+      "task": "Math: Integrals practice",
+      "date": "2025-11-15",
+      "duration_hours": 2
+    },
+    {
+      "task": "Chemistry: Electrochemistry notes",
+      "date": "2025-11-15",
+      "duration_hours": 2
+    },
+    {
+      "task": "CS: Implement linked list",
+      "date": "2025-11-15",
+      "duration_hours": 2
+    }
+  ],
+  "progress": [
+    {
+      "task": "Math: Integrals practice",
+      "status": "in-progress"
+    }
+  ]
+}
